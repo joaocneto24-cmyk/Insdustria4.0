@@ -1,0 +1,42 @@
+body {
+background-color: rgb(144, 255, 231);
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+height: 100%;
+margin: 0;
+text-align: center;
+}
+
+.caixa {
+    max-width: 1100px;
+    margin: 36px auto;  
+    padding: 28px;
+    background-color: aliceblue;
+    box-sizing: border-box;
+}
+
+.texto-de-7-linhas {
+    line-height: 1.55;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.texto-de-7-linhas p {
+    margin: 0;
+}
+
+.galeria  { 
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10%;
+    display: block;
+}
+
+
